@@ -1,0 +1,47 @@
+/* style.css */
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+canvas {
+  background: #222;
+  border: 2px solid white;
+}
+
+.game-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.hold-box {
+  color: #fff;
+  text-align: center;
+}
+
+#hold {
+  background: #222;
+  border: 2px solid #fff;
+}
+
+#game {
+  background-color: #222;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+  background-size: 30px 30px;
+  border: 2px solid white;
+}
+#hold {
+  background-color: #222;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+  border: 2px solid #fff;
+}
